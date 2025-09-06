@@ -1,0 +1,20 @@
+.form__field {
+  position: relative;
+}
+.form__field input {
+  width: 100%;
+  padding: 16px 8px 16px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+}
+.form__field input:focus {
+  border-color: #286dff;
+  outline: none;
+}
+.form__field input.error {
+  border-color: red;
+}
+
+/*# sourceMappingURL=input-styles.css.map */

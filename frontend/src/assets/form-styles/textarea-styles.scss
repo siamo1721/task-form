@@ -1,0 +1,27 @@
+.form__field {
+  position: relative;
+
+  textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    padding: 16px 8px 16px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: none;
+
+    &:focus {
+      border-color: #286dff;
+      outline: none;
+      max-height: 200px;
+    }
+
+    &.non__active {
+      max-height: 80px;
+    }
+  }
+  textarea.error {
+    border-color: red;
+  }
+}

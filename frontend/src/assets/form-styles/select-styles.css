@@ -1,0 +1,65 @@
+.select {
+  position: relative;
+  width: 100%;
+  max-height: 200px;
+  padding: 16px 8px 16px 12px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.select .selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #333;
+  font-size: 16px;
+}
+.select .selected .label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.select.error {
+  border-color: red;
+}
+
+.options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 200px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  z-index: 10;
+  overflow-y: auto;
+}
+.options .option {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.options .option:hover {
+  background-color: #f0f0f0;
+}
+.options .option .project__name {
+  padding: 16px 12px 0 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+.options .option .line {
+  border-bottom: 1px solid #ccc;
+}
+.options .text__nothing {
+  background: white;
+  padding: 16px 12px 12px 12px;
+}
+
+/*# sourceMappingURL=select-for-projects-styles.css.map */

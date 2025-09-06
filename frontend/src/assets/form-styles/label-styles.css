@@ -1,0 +1,20 @@
+label {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 16px;
+  transition: 0.2s ease all;
+  padding: 0 4px;
+  background-color: #fff;
+  pointer-events: none;
+}
+
+label.active {
+  top: 0;
+  font-size: 12px;
+  color: #888;
+}
+
+/*# sourceMappingURL=label-styles.css.map */
